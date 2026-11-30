@@ -11,6 +11,22 @@
     .project-top { position: relative; overflow: hidden; isolation: isolate; }
     .project-top img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
     .project-top:has(img)::after { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(8,15,33,.76), rgba(8,15,33,.28)); z-index: -1; }
+    .pixel-section { scroll-margin-top: 5rem; }
+    .pixel-intro > p { max-width: 62ch; margin: 0 0 1.5rem; }
+    .pixel-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap: 1.25rem; }
+    .pixel-card, .pixel-gallery figure { overflow: hidden; margin: 0; border: 1px solid #354366; border-radius: 1rem; background: #101b32; color: #f5f8ff; }
+    .pixel-card { display: flex; flex-direction: column; }
+    .pixel-card img, .pixel-gallery img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #1b2a48; }
+    .pixel-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: .65rem; padding: 1.25rem; }
+    .pixel-copy h3, .pixel-copy p { margin: 0; }
+    .pixel-copy .pixel-tag { color: #a9c5ff; font-size: .875rem; font-weight: 700; }
+    .pixel-copy a, .pixel-all { display: inline-flex; align-items: center; min-height: 44px; padding: .55rem .9rem; border-radius: .55rem; background: #b6ccff; color: #101b32; font-weight: 700; text-decoration: none; }
+    .pixel-copy a { margin-top: auto; }
+    .pixel-copy a:hover, .pixel-all:hover { background: #dce7ff; }
+    .pixel-section a:focus-visible { outline: 3px solid #79e8ff; outline-offset: 3px; }
+    .pixel-gallery { margin-block: 2rem; }
+    .pixel-gallery h3 { margin-bottom: .85rem; }
+    .pixel-gallery figcaption { padding: .65rem .9rem; }
   </style>
 </head>
 <body>
@@ -39,10 +55,44 @@
 <article class="skill-card reveal"><div>⚙</div><h3>Educação Tecnológica</h3><p>Robótica, gamificação, jogos digitais e materiais didáticos.</p><span>Robótica</span><span>GDevelop</span><span>IA</span></article></div></section>
 <section id="projetos" class="section alt"><div class="section-title reveal"><p>TRABALHOS EM DESTAQUE</p><h2>Projetos</h2></div><div class="projects">
 <article class="project reveal"><div class="project-top gradient-two"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&amp;fit=crop&amp;w=800&amp;q=78" alt="" loading="lazy" decoding="async"><strong>EDUCAÇÃO</strong></div><div class="project-body"><h3>Portal de Avaliações</h3><p>Portal educacional que reúne avaliações em um só lugar e facilita o acesso dos estudantes às atividades.</p><a href="https://hebersonmiliano.github.io/portal-de-avaliacoes/" target="_blank" rel="noopener noreferrer">Acessar o portal</a></div></article>
-<article class="project reveal"><div class="project-top gradient-three"><img src="https://hebersonmiliano.github.io/portal-jogos/previas/portal.jpg?v=1862446f" alt="" loading="lazy" decoding="async"><strong>JOGOS DIGITAIS</strong></div><div class="project-body"><h3>Portal Pixel</h3><p>Portal de jogos independentes para jogar direto no navegador, no computador ou no celular, sem instalação.</p><a href="https://hebersonmiliano.github.io/portal-jogos/" target="_blank" rel="noopener noreferrer">Explorar jogos</a></div></article>
+<article class="project reveal"><div class="project-top gradient-three"><img src="https://hebersonmiliano.github.io/portal-jogos/previas/portal.jpg?v=1862446f" alt="" loading="lazy" decoding="async"><strong>JOGOS DIGITAIS</strong></div><div class="project-body"><h3>Portal Pixel</h3><p>Portal de jogos independentes para jogar direto no navegador, no computador ou no celular, sem instalação.</p><a href="https://hebersonmiliano.github.io/portal-jogos/" target="_blank" rel="noopener noreferrer">Explorar jogos</a> <a href="#jogos-em-destaque">Ver jogos em destaque</a></div></article>
 <article class="project reveal"><div class="project-top gradient-one"><img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&amp;fit=crop&amp;w=800&amp;q=78" alt="" loading="lazy" decoding="async"><span>01</span><strong>PYTHON</strong></div><div class="project-body"><h3>Python para Iniciantes</h3><p>Conteúdos e exercícios progressivos para ensinar lógica e programação de forma prática.</p><a href="https://github.com/Hebersonmiliano/Python" target="_blank" rel="noopener">Ver no GitHub →</a></div></article>
 <article class="project reveal"><div class="project-top gradient-two"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&amp;fit=crop&amp;w=800&amp;q=78" alt="" loading="lazy" decoding="async"><span>02</span><strong>EDUCAÇÃO</strong></div><div class="project-body"><h3>Robô Academy</h3><p>Jogo educacional que integra matemática, robótica e gamificação em missões e desafios.</p><a href="#contato">Conhecer o projeto →</a></div></article>
 <article class="project reveal"><div class="project-top gradient-three"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=800&amp;q=78" alt="" loading="lazy" decoding="async"><span>03</span><strong>WEB</strong></div><div class="project-body"><h3>Desenvolvimento de Sistemas</h3><p>Projetos didáticos completos, da análise do problema ao desenvolvimento e deploy.</p><a href="https://github.com/Hebersonmiliano" target="_blank" rel="noopener">Explorar projetos →</a></div></article></div></section>
+<section id="jogos-em-destaque" class="section alt pixel-section" aria-labelledby="pixel-title">
+  <div class="pixel-intro">
+    <div class="section-title"><p>PORTAL PIXEL</p><h2 id="pixel-title">Jogos em destaque</h2></div>
+    <p>Uma seleção de jogos que você pode experimentar direto no navegador, de desafios de programação a aventuras e simuladores.</p>
+  </div>
+  <div class="pixel-grid"><article class="pixel-card">
+  <img src="https://hebersonmiliano.github.io/portal-jogos/assets/arena-dev/capa.jpg" alt="" loading="lazy" decoding="async">
+  <div class="pixel-copy"><p class="pixel-tag">Educativo · Arcade</p><h3>Arena Dev</h3><p>Duelos de cálculo contra o computador, com binário, lógica e precedência de operadores. Ranking dos melhores alunos da escola.</p><a href="https://hebersonmiliano.github.io/portal-jogos/jogos/arena-dev/index.html" target="_blank" rel="noopener noreferrer" aria-label="Jogar Arena Dev">Jogar agora</a></div>
+</article>
+<article class="pixel-card">
+  <img src="https://hebersonmiliano.github.io/portal-jogos/assets/missao-html5/capa.jpg" alt="" loading="lazy" decoding="async">
+  <div class="pixel-copy"><p class="pixel-tag">Educativo · Puzzle</p><h3>Trilha Dev</h3><p>Seis trilhas, de HTML5 a Git: 21 fases, 210 questões sorteadas, cronômetro, ranking da turma e certificado.</p><a href="https://hebersonmiliano.github.io/portal-jogos/jogos/missao-html5/index.html" target="_blank" rel="noopener noreferrer" aria-label="Jogar Trilha Dev">Jogar agora</a></div>
+</article>
+<article class="pixel-card">
+  <img src="https://hebersonmiliano.github.io/portal-jogos/assets/faisca-2/capa.jpg" alt="" loading="lazy" decoding="async">
+  <div class="pixel-copy"><p class="pixel-tag">Ação · Aventura</p><h3>FAÍSCA 2 — Castelo das Cinzas</h3><p>Um lenço. Oito desafios. Um castelo vivo.</p><a href="https://hebersonmiliano.github.io/portal-jogos/jogos/faisca-2/index.html" target="_blank" rel="noopener noreferrer" aria-label="Jogar FAÍSCA 2 — Castelo das Cinzas">Jogar agora</a></div>
+</article>
+<article class="pixel-card">
+  <img src="https://hebersonmiliano.github.io/portal-jogos/assets/cafe-com-patas/pedidos.png" alt="" loading="lazy" decoding="async">
+  <div class="pixel-copy"><p class="pixel-tag">Simulação · Estratégia</p><h3>Café com Patas</h3><p>Um café. Muitas patas. Vista o avental da raposa e cuide da cafeteria mais acolhedora da vizinhança.</p><a href="https://hebersonmiliano.github.io/portal-jogos/jogos/cafe-com-patas/index.html" target="_blank" rel="noopener noreferrer" aria-label="Jogar Café com Patas">Jogar agora</a></div>
+</article>
+<article class="pixel-card">
+  <img src="https://hebersonmiliano.github.io/portal-jogos/assets/imperio-industrial-2/capa.jpg" alt="" loading="lazy" decoding="async">
+  <div class="pixel-copy"><p class="pixel-tag">Simulação · Estratégia</p><h3>Do Zero ao Império Industrial 2</h3><p>Uma oficina alugada, R$ 100 e um bairro inteiro de clientes. Do zero ao império, agora no Distrito Industrial.</p><a href="https://hebersonmiliano.github.io/portal-jogos/jogos/imperio-industrial-2/index.html?v=0.9.9" target="_blank" rel="noopener noreferrer" aria-label="Jogar Do Zero ao Império Industrial 2">Jogar agora</a></div>
+</article>
+<article class="pixel-card">
+  <img src="https://hebersonmiliano.github.io/portal-jogos/jogos/ultima-transmissao/assets/recepcao.png" alt="" loading="lazy" decoding="async">
+  <div class="pixel-copy"><p class="pixel-tag">Aventura · Puzzle</p><h3>A Última Transmissão</h3><p>Um pedido de socorro. Três versões. Uma verdade. Investigue o desaparecimento do jornalista Miguel.</p><a href="https://hebersonmiliano.github.io/portal-jogos/jogos/ultima-transmissao/index.html" target="_blank" rel="noopener noreferrer" aria-label="Jogar A Última Transmissão">Jogar agora</a></div>
+</article></div>
+  <div class="pixel-gallery"><h3>Por dentro de Império Industrial 2</h3><div class="pixel-grid"><figure><a href="https://hebersonmiliano.github.io/portal-jogos/assets/imperio-industrial-2/visao-geral.jpg" target="_blank" rel="noopener noreferrer"><img src="https://hebersonmiliano.github.io/portal-jogos/assets/imperio-industrial-2/visao-geral.jpg" alt="Ampliar captura: Distrito Industrial" loading="lazy" decoding="async"></a><figcaption>Distrito Industrial</figcaption></figure>
+<figure><a href="https://hebersonmiliano.github.io/portal-jogos/assets/imperio-industrial-2/linha-automatica.jpg" target="_blank" rel="noopener noreferrer"><img src="https://hebersonmiliano.github.io/portal-jogos/assets/imperio-industrial-2/linha-automatica.jpg" alt="Ampliar captura: Linha de produção" loading="lazy" decoding="async"></a><figcaption>Linha de produção</figcaption></figure>
+<figure><a href="https://hebersonmiliano.github.io/portal-jogos/assets/imperio-industrial-2/noite.jpg" target="_blank" rel="noopener noreferrer"><img src="https://hebersonmiliano.github.io/portal-jogos/assets/imperio-industrial-2/noite.jpg" alt="Ampliar captura: Distrito à noite" loading="lazy" decoding="async"></a><figcaption>Distrito à noite</figcaption></figure></div></div>
+  <a class="pixel-all" href="https://hebersonmiliano.github.io/portal-jogos/#jogos" target="_blank" rel="noopener noreferrer">Ver catálogo completo no Portal Pixel</a>
+</section>
 <section id="contato" class="contact"><div class="reveal"><p class="eyebrow">VAMOS CONVERSAR?</p><h2>Ideias ganham vida quando são compartilhadas.</h2><p>Estou disponível para projetos educacionais, desenvolvimento de sistemas, palestras e parcerias.</p></div><div class="contact-links reveal"><a href="https://wa.me/5562984893962?text=Ol%C3%A1%2C%20Heberson!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20um%20projeto." target="_blank" rel="noopener noreferrer">Pedir orçamento pelo WhatsApp</a><a href="mailto:hebersonmiliano@gmail.com">✉ hebersonmiliano@gmail.com</a><a href="https://github.com/Hebersonmiliano" target="_blank" rel="noopener">⌘ github.com/Hebersonmiliano</a></div></section>
 </main>
 <footer><strong>Heberson Miliano</strong><span>Professor • Desenvolvedor • Educador</span><small>© 2026. Desenvolvido com dedicação e tecnologia.</small></footer>
